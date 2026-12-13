@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"eb65c0c288c7ff35","x":-400,"y":-300,"width":250,"height":60,"type":"text","text":"fasdfasdf"},
+		{"id":"7b83b48931c42ebb","x":-40,"y":-300,"width":250,"height":60,"type":"text","text":"test "},
+		{"id":"64080ee1cc1b5ebb","x":-475,"y":-100,"width":815,"height":400,"type":"file","file":"notes/ddia/ddd-strategic-design.md"}
+	],
+	"edges":[
+		{"id":"976b23179c7d1e43","fromNode":"eb65c0c288c7ff35","fromSide":"right","toNode":"7b83b48931c42ebb","toSide":"left"}
+	]
+}

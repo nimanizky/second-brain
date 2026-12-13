@@ -59,14 +59,14 @@ Use it when a word like “transaction,” “account,” or “success” leave
 
 ### Example: don't name every operation `transfer`
 
-| Term | Meaning in this example |
-| --- | --- |
-| **Top-up** | Adds funds to the customer's wallet from an external funding source. |
-| **Payment** | Pays for a purchase; may be initiated, authorized, captured, or failed depending on the flow. |
-| **Disbursement / payout** | Sends money to a beneficiary, such as a merchant's bank account. |
-| **Merchant settlement** | Determines what is owed across eligible payments, fees, and adjustments. A payout moves the funds; it needn't happen at the moment that settlement is calculated. |
-| **Hold** | Reserves funds temporarily so the customer can't spend them twice. A hold can be posted against or released. |
-| **Escrow** | A separate arrangement where funds are held subject to release conditions. A simple balance hold is not automatically escrow. |
+| Term                      | Meaning in this example                                                                                                                                           |     |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| **Top-up**                | Adds funds to the customer's wallet from an external funding source.                                                                                              |     |
+| **Payment**               | Pays for a purchase; may be initiated, authorized, captured, or failed depending on the flow.                                                                     |     |
+| **Disbursement / payout** | Sends money to a beneficiary, such as a merchant's bank account.                                                                                                  |     |
+| **Merchant settlement**   | Determines what is owed across eligible payments, fees, and adjustments. A payout moves the funds; it needn't happen at the moment that settlement is calculated. |     |
+| **Hold**                  | Reserves funds temporarily so the customer can't spend them twice. A hold can be posted against or released.                                                      |     |
+| **Escrow**                | A separate arrangement where funds are held subject to release conditions. A simple balance hold is not automatically escrow.                                     |     |
 
 Instead of “the transaction succeeded,” say “the payment was captured; merchant payout is pending.” That tells Support what to explain and Engineering which state to inspect.
 
