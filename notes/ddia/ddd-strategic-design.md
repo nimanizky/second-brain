@@ -1,7 +1,7 @@
 ---
 type: framework
 series: ddd-strategic-design
-tags: [software-engineering, domain-driven-design, payments]
+tags: [software-engineering, domain-driven-design]
 ---
 
 # Domain-Driven Design: Strategic Design
@@ -47,7 +47,7 @@ Mission-critical is not the same as core. A basic ledger can be generic or suppo
 
 ## Ubiquitous language
 
-#ddd/ubiquitous-language
+#ddd/ubiquitous-language #payments
 
 ### Idea
 
