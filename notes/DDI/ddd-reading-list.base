@@ -1,0 +1,22 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'series == "ddd-strategic-design"'
+    - 'sequence > 0'
+properties:
+  file.name:
+    displayName: Note
+  note.sequence:
+    displayName: Order
+  note.type:
+    displayName: Type
+views:
+  - type: table
+    name: DDD reading list
+    order:
+      - note.sequence
+      - file.name
+      - note.type
+    sort:
+      - property: note.sequence
+        direction: ASC
